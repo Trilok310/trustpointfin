@@ -1,21 +1,21 @@
 {
-  "symbol": "BAJFINANCE",
+  "symbol": "ADANIPOWER",
   "slides": [
     {
       "slideIndex": 1,
       "tag": "AUCTION MARKET THEORY • CASE STUDY",
-      "headline": "Why Smart Money Bought ₹672.01 Cr of BAJFINANCE While Retail Panicked",
-      "subheadline": "Price dropped -2.8%, but institutional delivery surged to an abnormal 60.9%. Here is the order flow breakdown.",
+      "headline": "Why Smart Money Bought ₹14962.08 Cr of ADANIPOWER While Retail Panicked",
+      "subheadline": "Price dropped -5.47%, but institutional delivery surged to an abnormal 69.76%. Here is the order flow breakdown.",
       "statBox": {
         "label": "Institutional Delivery",
-        "value": "60.9%"
+        "value": "69.76%"
       }
     },
     {
       "slideIndex": 2,
       "tag": "THE LIQUIDITY TRAP",
       "headline": "Retail Sees Panic. Smart Money Sees Wholesale Value.",
-      "body": "When broad market sentiment is fearful (FIIs 75.92% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
+      "body": "When broad market sentiment is fearful (FIIs 74.49% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
       "bullets": [
         "Retail Stance: Selling into breakdown support levels",
         "Smart Money Stance: Passive limit-order absorption at wholesale prices"
@@ -25,23 +25,23 @@
       "slideIndex": 3,
       "tag": "QUANTITATIVE FOOTPRINT",
       "headline": "The Delta & Delivery Divergence",
-      "body": "Normal daily delivery for BAJFINANCE hovers between 35–45%. Today's jump to 60.9% with ₹672.01 Cr committed proves strong institutional hands stepping in.",
+      "body": "Normal daily delivery for ADANIPOWER hovers between 35–45%. Today's jump to 69.76% with ₹14962.08 Cr committed proves strong institutional hands stepping in.",
       "metrics": [
         {
           "name": "Close Price",
-          "value": "₹1060.5"
+          "value": "₹186.94"
         },
         {
           "name": "Day Change",
-          "value": "-2.8%"
+          "value": "-5.47%"
         },
         {
           "name": "Delivery %",
-          "value": "60.9%"
+          "value": "69.76%"
         },
         {
           "name": "Capital Deployed",
-          "value": "₹672.01 Cr"
+          "value": "₹14962.08 Cr"
         }
       ]
     },
@@ -66,5 +66,5 @@
       "disclosure": "Authorised Person of Angel One Ltd. For educational research only."
     }
   ],
-  "caption": "🚨 Why Did Smart Money Accumulate ₹672.01 Cr of BAJFINANCE on a Red Day? 📊\n\nRetail traders see a -2.8% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ BAJFINANCE saw an abnormal delivery ratio of 60.9%.\n2️⃣ Out of total turnover, over ₹672.01 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 75.92% net short in Index Futures while Retail is 64.99% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #BAJFINANCE #TrustPointFin #DalalStreet #PriceActionTrading"
+  "caption": "🚨 Why Did Smart Money Accumulate ₹14962.08 Cr of ADANIPOWER on a Red Day? 📊\n\nRetail traders see a -5.47% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ ADANIPOWER saw an abnormal delivery ratio of 69.76%.\n2️⃣ Out of total turnover, over ₹14962.08 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 74.49% net short in Index Futures while Retail is 64.58% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #ADANIPOWER #TrustPointFin #DalalStreet #PriceActionTrading"
 }
