@@ -1,21 +1,21 @@
 {
-  "symbol": "KOTAKBANK",
+  "symbol": "SBIN",
   "slides": [
     {
       "slideIndex": 1,
       "tag": "AUCTION MARKET THEORY • CASE STUDY",
-      "headline": "Why Smart Money Bought ₹352.2 Cr of KOTAKBANK While Retail Panicked",
-      "subheadline": "Price dropped -1.19%, but institutional delivery surged to an abnormal 61.17%. Here is the order flow breakdown.",
+      "headline": "Why Smart Money Bought ₹1447.19 Cr of SBIN While Retail Panicked",
+      "subheadline": "Price dropped -4.06%, but institutional delivery surged to an abnormal 61.24%. Here is the order flow breakdown.",
       "statBox": {
         "label": "Institutional Delivery",
-        "value": "61.17%"
+        "value": "61.24%"
       }
     },
     {
       "slideIndex": 2,
       "tag": "THE LIQUIDITY TRAP",
       "headline": "Retail Sees Panic. Smart Money Sees Wholesale Value.",
-      "body": "When broad market sentiment is fearful (FIIs 74.12% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
+      "body": "When broad market sentiment is fearful (FIIs 75.86% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
       "bullets": [
         "Retail Stance: Selling into breakdown support levels",
         "Smart Money Stance: Passive limit-order absorption at wholesale prices"
@@ -25,23 +25,23 @@
       "slideIndex": 3,
       "tag": "QUANTITATIVE FOOTPRINT",
       "headline": "The Delta & Delivery Divergence",
-      "body": "Normal daily delivery for KOTAKBANK hovers between 35–45%. Today's jump to 61.17% with ₹352.2 Cr committed proves strong institutional hands stepping in.",
+      "body": "Normal daily delivery for SBIN hovers between 35–45%. Today's jump to 61.24% with ₹1447.19 Cr committed proves strong institutional hands stepping in.",
       "metrics": [
         {
           "name": "Close Price",
-          "value": "₹516.2"
+          "value": "₹1074"
         },
         {
           "name": "Day Change",
-          "value": "-1.19%"
+          "value": "-4.06%"
         },
         {
           "name": "Delivery %",
-          "value": "61.17%"
+          "value": "61.24%"
         },
         {
           "name": "Capital Deployed",
-          "value": "₹352.2 Cr"
+          "value": "₹1447.19 Cr"
         }
       ]
     },
@@ -66,5 +66,5 @@
       "disclosure": "Authorised Person of Angel One Ltd. For educational research only."
     }
   ],
-  "caption": "🚨 Why Did Smart Money Accumulate ₹352.2 Cr of KOTAKBANK on a Red Day? 📊\n\nRetail traders see a -1.19% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ KOTAKBANK saw an abnormal delivery ratio of 61.17%.\n2️⃣ Out of total turnover, over ₹352.2 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 74.12% net short in Index Futures while Retail is 67.64% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #KOTAKBANK #TrustPointFin #DalalStreet #PriceActionTrading"
+  "caption": "🚨 Why Did Smart Money Accumulate ₹1447.19 Cr of SBIN on a Red Day? 📊\n\nRetail traders see a -4.06% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ SBIN saw an abnormal delivery ratio of 61.24%.\n2️⃣ Out of total turnover, over ₹1447.19 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 75.86% net short in Index Futures while Retail is 69.85% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #SBIN #TrustPointFin #DalalStreet #PriceActionTrading"
 }
