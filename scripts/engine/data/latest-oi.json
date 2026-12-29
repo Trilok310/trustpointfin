@@ -1,105 +1,105 @@
 {
-  "date": "Participant wise Open Interest no of contracts in Equity Derivatives as on Dec 28, 2026,,,,,,,,,,,,,,",
+  "date": "Participant wise Open Interest no of contracts in Equity Derivatives as on Dec 29, 2026,,,,,,,,,,,,,,",
   "participants": {
     "Client": {
       "indexFutures": {
-        "long": 186956,
-        "short": 66572,
-        "total": 253528,
-        "net": 120384,
-        "longPercent": 73.74,
-        "shortPercent": 26.26
+        "long": 165015,
+        "short": 54618,
+        "total": 219633,
+        "net": 110397,
+        "longPercent": 75.13,
+        "shortPercent": 24.87
       },
       "stockFutures": {
-        "long": 3367708,
-        "short": 251895,
-        "net": 3115813
+        "long": 3250474,
+        "short": 191259,
+        "net": 3059215
       },
       "indexOptions": {
-        "callLong": 4157545,
-        "putLong": 3621504,
-        "callShort": 4050282,
-        "putShort": 3976571,
-        "netCalls": 107263,
-        "netPuts": -355067
+        "callLong": 2237041,
+        "putLong": 1597092,
+        "callShort": 2092863,
+        "putShort": 2068392,
+        "netCalls": 144178,
+        "netPuts": -471300
       }
     },
     "DII": {
       "indexFutures": {
-        "long": 41666,
-        "short": 27557,
-        "total": 69223,
-        "net": 14109,
-        "longPercent": 60.19,
-        "shortPercent": 39.81
+        "long": 35577,
+        "short": 28653,
+        "total": 64230,
+        "net": 6924,
+        "longPercent": 55.39,
+        "shortPercent": 44.61
       },
       "stockFutures": {
-        "long": 395076,
-        "short": 4611469,
-        "net": -4216393
+        "long": 263563,
+        "short": 4385097,
+        "net": -4121534
       },
       "indexOptions": {
-        "callLong": 8999,
-        "putLong": 54169,
-        "callShort": 3978,
-        "putShort": 2029,
-        "netCalls": 5021,
-        "netPuts": 52140
+        "callLong": 1993,
+        "putLong": 43576,
+        "callShort": 210,
+        "putShort": 270,
+        "netCalls": 1783,
+        "netPuts": 43306
       }
     },
     "FII": {
       "indexFutures": {
-        "long": 52097,
-        "short": 168100,
-        "total": 220197,
-        "net": -116003,
-        "longPercent": 23.66,
-        "shortPercent": 76.34
+        "long": 32416,
+        "short": 117633,
+        "total": 150049,
+        "net": -85217,
+        "longPercent": 21.6,
+        "shortPercent": 78.4
       },
       "stockFutures": {
-        "long": 3573799,
-        "short": 2808033,
-        "net": 765766
+        "long": 3351753,
+        "short": 2702518,
+        "net": 649235
       },
       "indexOptions": {
-        "callLong": 734802,
-        "putLong": 988027,
-        "callShort": 908317,
-        "putShort": 753159,
-        "netCalls": -173515,
-        "netPuts": 234868
+        "callLong": 323678,
+        "putLong": 583509,
+        "callShort": 502717,
+        "putShort": 272939,
+        "netCalls": -179039,
+        "netPuts": 310570
       }
     },
     "Pro": {
       "indexFutures": {
-        "long": 42290,
-        "short": 60780,
-        "total": 103070,
-        "net": -18490,
-        "longPercent": 41.03,
-        "shortPercent": 58.97
+        "long": 17517,
+        "short": 49621,
+        "total": 67138,
+        "net": -32104,
+        "longPercent": 26.09,
+        "shortPercent": 73.91
       },
       "stockFutures": {
-        "long": 853533,
-        "short": 518719,
-        "net": 334814
+        "long": 707787,
+        "short": 294703,
+        "net": 413084
       },
       "indexOptions": {
-        "callLong": 1237266,
-        "putLong": 1187493,
-        "callShort": 1176035,
-        "putShort": 1119433,
-        "netCalls": 61231,
-        "netPuts": 68060
+        "callLong": 570419,
+        "putLong": 562237,
+        "callShort": 537340,
+        "putShort": 444813,
+        "netCalls": 33079,
+        "netPuts": 117424
       }
     }
   },
   "summary": {
-    "fiiIndexLongPercent": 23.66,
-    "fiiIndexShortPercent": 76.34,
-    "clientIndexLongPercent": 73.74,
-    "clientIndexShortPercent": 26.260000000000005,
-    "retailFiiDivergence": 50.08,
+    "fiiIndexLongPercent": 21.6,
+    "fiiIndexShortPercent": 78.4,
+    "clientIndexLongPercent": 75.13,
+    "clientIndexShortPercent": 24.870000000000005,
+    "retailFiiDivergence": 53.53,
     "marketStance": "Extreme Smart Money Trap Setup: FIIs heavily net short in Index Futures while Retail is aggressively long. High vulnerability to downward pressure or sharp short-covering traps."
   }
 }
