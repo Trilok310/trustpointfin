@@ -1,21 +1,21 @@
 {
-  "symbol": "INDIGO",
+  "symbol": "MARUTI",
   "slides": [
     {
       "slideIndex": 1,
       "tag": "AUCTION MARKET THEORY • CASE STUDY",
-      "headline": "Why Smart Money Bought ₹765.93 Cr of INDIGO While Retail Panicked",
-      "subheadline": "Price dropped -1.11%, but institutional delivery surged to an abnormal 62.2%. Here is the order flow breakdown.",
+      "headline": "Why Smart Money Bought ₹335.13 Cr of MARUTI While Retail Panicked",
+      "subheadline": "Price dropped -1.42%, but institutional delivery surged to an abnormal 60.54%. Here is the order flow breakdown.",
       "statBox": {
         "label": "Institutional Delivery",
-        "value": "62.2%"
+        "value": "60.54%"
       }
     },
     {
       "slideIndex": 2,
       "tag": "THE LIQUIDITY TRAP",
       "headline": "Retail Sees Panic. Smart Money Sees Wholesale Value.",
-      "body": "When broad market sentiment is fearful (FIIs 74.36% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
+      "body": "When broad market sentiment is fearful (FIIs 78.4% short in Index Futures), retail traders dump holdings at market bid prices. Institutional algorithms use this sell-side liquidity to fill large block buy orders without driving prices higher.",
       "bullets": [
         "Retail Stance: Selling into breakdown support levels",
         "Smart Money Stance: Passive limit-order absorption at wholesale prices"
@@ -25,23 +25,23 @@
       "slideIndex": 3,
       "tag": "QUANTITATIVE FOOTPRINT",
       "headline": "The Delta & Delivery Divergence",
-      "body": "Normal daily delivery for INDIGO hovers between 35–45%. Today's jump to 62.2% with ₹765.93 Cr committed proves strong institutional hands stepping in.",
+      "body": "Normal daily delivery for MARUTI hovers between 35–45%. Today's jump to 60.54% with ₹335.13 Cr committed proves strong institutional hands stepping in.",
       "metrics": [
         {
           "name": "Close Price",
-          "value": "₹5412.5"
+          "value": "₹12963"
         },
         {
           "name": "Day Change",
-          "value": "-1.11%"
+          "value": "-1.42%"
         },
         {
           "name": "Delivery %",
-          "value": "62.2%"
+          "value": "60.54%"
         },
         {
           "name": "Capital Deployed",
-          "value": "₹765.93 Cr"
+          "value": "₹335.13 Cr"
         }
       ]
     },
@@ -66,5 +66,5 @@
       "disclosure": "Authorised Person of Angel One Ltd. For educational research only."
     }
   ],
-  "caption": "🚨 Why Did Smart Money Accumulate ₹765.93 Cr of INDIGO on a Red Day? 📊\n\nRetail traders see a -1.11% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ INDIGO saw an abnormal delivery ratio of 62.2%.\n2️⃣ Out of total turnover, over ₹765.93 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 74.36% net short in Index Futures while Retail is 73.75% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #INDIGO #TrustPointFin #DalalStreet #PriceActionTrading"
+  "caption": "🚨 Why Did Smart Money Accumulate ₹335.13 Cr of MARUTI on a Red Day? 📊\n\nRetail traders see a -1.42% drop and panic sell. But when you look under the hood with Auction Market Theory and Order Flow, the story is completely different:\n\n🔍 The Institutional Due Diligence:\n1️⃣ MARUTI saw an abnormal delivery ratio of 60.54%.\n2️⃣ Out of total turnover, over ₹335.13 Crore was taken home in genuine demat delivery — not intraday speculation.\n3️⃣ FIIs are currently 78.4% net short in Index Futures while Retail is 75.13% long. In this asymmetric market, institutions accumulate selective blue-chips at wholesale discount levels.\n\n💡 The Key Takeaway:\nWhen price makes a lower low but institutional delivery volume spikes with absorption, smart money is accumulating passive liquidity. Wait for Value Area confirmation before taking exposure.\n\n📩 Comment \"FLOW\" below and we will send our complete Auction Market Theory Quick Reference Guide directly to your DMs!\n\n🔗 Check the link in our bio to connect with our financial research desk and open an account.\n\n#AuctionMarketTheory #OrderFlow #StockMarketIndia #SmartMoneyConcepts #Nifty50 #MARUTI #TrustPointFin #DalalStreet #PriceActionTrading"
 }
